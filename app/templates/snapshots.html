@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Snapshot Gallery - AR Fashion Assistant</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body class="snapshots-page">
+  <nav class="top-bar">
+    <a class="back-btn" href="/">&#8592; Back</a>
+    <span class="top-title">&#128247; Snapshot Gallery</span>
+  </nav>
+  <div class="snap-gallery">
+    {% if snapshots %}
+      {% for s in snapshots %}
+        <div class="snap-item">
+          <img src="/static/snapshots/{{ s }}" alt="{{ s }}" />
+          <p>{{ s }}</p>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="snap-empty">
+        <p>No snapshots yet. Press <kbd>Q</kbd> or click "Save Snapshot" while trying on an outfit.</p>
+        <a href="/" class="btn btn-primary">Try an Outfit</a>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

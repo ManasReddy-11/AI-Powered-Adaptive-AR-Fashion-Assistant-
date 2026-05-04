@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR Fashion Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="landing">
+  <header class="hero">
+    <div class="hero-bg-shapes">
+      <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+    </div>
+    <nav class="nav-bar">
+      <div class="logo"><span class="logo-icon">👗</span><span>AR Fashion Assistant</span></div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#categories">Try Now</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+
+      <h1>AI-Powered<br /><span class="gradient-text">Adaptive AR Fashion</span><br />Assistant</h1>
+      <p class="hero-sub">Try clothes virtually using your webcam. Powered by real-time body measurement analysis, gesture intelligence, and multilingual voice commands.</p>
+      <div class="hero-cta">
+        <a href="#categories" class="btn btn-primary">Try On Now ↓</a>
+      </div>
+
+    </div>
+  </header>
+
+  <section class="features-strip" id="features">
+    <div class="feature-pill">🤖 AI Size Recommendation</div>
+    <div class="feature-pill">🖐 Gesture Controls</div>
+    <div class="feature-pill">🎤 Voice (English + Tamil)</div>
+    <div class="feature-pill">📐 Body Measurement Analysis</div>
+    <div class="feature-pill">🎨 Skin Tone Colour Matching</div>
+    <div class="feature-pill">📸 Outfit Snapshot</div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h3>Pose Detection</h3><p>MediaPipe tracks 33 body keypoints in real time to locate shoulders and hips.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Body Measurement</h3><p>Shoulder width is normalised to estimate your clothing size (S / M / L).</p></div>
+      <div class="step"><div class="step-num">03</div><h3>AR Overlay</h3><p>Transparent PNG garments are alpha-blended onto the live feed, anchored to body landmarks.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Gesture &amp; Voice</h3><p>Swipe to change outfits, thumbs-up to save, or speak commands in English or Tamil.</p></div>
+    </div>
+  </section>
+
+  <section class="section categories-section" id="categories">
+    <h2 class="section-title">Choose a Category</h2>
+    <p class="section-sub">Select your occasion and start trying outfits virtually</p>
+    <div class="category-grid">
+      <a href="/tryon/formal" class="cat-card formal"><div class="cat-icon">👔</div><h3>Formal</h3><p>Office, Interviews &amp; Weddings</p><span class="cat-cta">Try Formal →</span></a>
+      <a href="/tryon/summer" class="cat-card summer"><div class="cat-icon">👕</div><h3>Summer / Casual</h3><p>Beach, College &amp; Parties</p><span class="cat-cta">Try Summer →</span></a>
+      <a href="/tryon/winter" class="cat-card winter"><div class="cat-icon">🧥</div><h3>Winter</h3><p>Cold Weather &amp; Outdoor Wear</p><span class="cat-cta">Try Winter →</span></a>
+    </div>
+  </section>
+
+  <section class="section tech-section">
+    <h2 class="section-title">Technology Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-item"><span>🐍</span>Python 3.13</div>
+      <div class="tech-item"><span>🌶</span>Flask</div>
+      <div class="tech-item"><span>👁</span>OpenCV</div>
+      <div class="tech-item"><span>🤸</span>MediaPipe</div>
+      <div class="tech-item"><span>🎤</span>SpeechRecognition</div>
+      <div class="tech-item"><span>🔊</span>pyttsx3</div>
+      <div class="tech-item"><span>🧮</span>NumPy</div>
+      <div class="tech-item"><span>🎨</span>Alpha Blending</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p><strong>AI-Powered Adaptive AR Fashion Assistant with Voice &amp; Gesture Intelligence</strong></p>
+  </footer>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
